@@ -1,0 +1,1 @@
+Italian Guide by StandardBus -> [https://www.reboot.ms/forum/threads...-amiibo-su-tag-nfc-usando-arduino-rc522.5089/](https://www.reboot.ms/forum/threads/amiibomb-clonare-gli-amiibo-su-tag-nfc-usando-arduino-rc522.5089/)
