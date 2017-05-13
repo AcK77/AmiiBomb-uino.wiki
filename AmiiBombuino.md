@@ -1,0 +1,1 @@
+3D Case by aut0mat3d -> [https://www.thingiverse.com/thing:2316754](https://www.thingiverse.com/thing:2316754)
